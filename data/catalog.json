@@ -1,0 +1,42 @@
+[
+  {
+    "code": "P01",
+    "name": "Chicken Puff",
+    "price": 240.0
+  },
+  {
+    "code": "P02",
+    "name": "Vegetable Puff",
+    "price": 200.0
+  },
+  {
+    "code": "P03",
+    "name": "Egg Bun",
+    "price": 180.0
+  },
+  {
+    "code": "P04",
+    "name": "Sausage Roll",
+    "price": 220.0
+  },
+  {
+    "code": "P05",
+    "name": "Cheese Croissant",
+    "price": 350.0
+  },
+  {
+    "code": "P06",
+    "name": "Apple Pie Slice",
+    "price": 300.0
+  },
+  {
+    "code": "P07",
+    "name": "Blueberry Muffin",
+    "price": 280.0
+  },
+  {
+    "code": "P08",
+    "name": "Cinnamon Roll",
+    "price": 260.0
+  }
+]
